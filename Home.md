@@ -1,6 +1,6 @@
 # VVS Intelligence Dashboard API Documentation
 
-**Last Updated**: 2026-02-07 21:14:25  
+**Last Updated**: 2026-02-07 21:18:22  
 **API Version**: 1.0.0  
 **Base URL**: `https://app-test.vluchtelingenvolgsysteem.nl/rest/intelligencedashboard/v1`
 
