@@ -1,6 +1,6 @@
 # VVS Intelligence Dashboard API Documentation
 
-**Last Updated**: 2026-02-07 21:18:22  
+**Last Updated**: 2026-02-07 21:25:04  
 **API Version**: 1.0.0  
 **Base URL**: `https://app-test.vluchtelingenvolgsysteem.nl/rest/intelligencedashboard/v1`
 
@@ -11,7 +11,13 @@ Het VVS (Vluchtelingen Volgsysteem) Intelligence Dashboard API biedt toegang tot
 ## 🔗 Beschikbare Endpoints
 
 | Endpoint | Beschrijving | Privacy | Incrementeel |
-|----------|--------------|---------|--------------|\n| [GetGemeentes](GetGemeentes) | Gemeente statistieken | ✅ Laag | ❌ Nee |\n| [GetGroepen](GetGroepen) | Groepsrelaties | ⚠️ Gemiddeld | ❌ Nee |\n| [GetLocaties](GetLocaties) | Opvanglocaties | ✅ Laag | ✅ Ja |\n| [GetPersonen](GetPersonen) | Vluchtelingen | ⚠️ Hoog | ✅ Ja |\n| [GetVerhuizingen](GetVerhuizingen) | Verplaatsingen | ⚠️ Gemiddeld | ✅ Ja |\n
+|----------|--------------|---------|--------------|
+| [GetGemeentes](GetGemeentes) | Gemeente statistieken | ✅ Laag | ❌ Nee |
+| [GetGroepen](GetGroepen) | Groepsrelaties | ⚠️ Gemiddeld | ❌ Nee |
+| [GetLocaties](GetLocaties) | Opvanglocaties | ✅ Laag | ✅ Ja |
+| [GetPersonen](GetPersonen) | Vluchtelingen | ⚠️ Hoog | ✅ Ja |
+| [GetVerhuizingen](GetVerhuizingen) | Verplaatsingen | ⚠️ Gemiddeld | ✅ Ja |
+
 
 ## 🎯 Quick Start
 
