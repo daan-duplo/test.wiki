@@ -1,12 +1,15 @@
 # GetGroepen
 
 **Endpoint**: `GET /GetGroepen`  
-**Privacy**: ⚠️ GEMIDDELD
+**Privacy**: ⚠️ Gemiddeld
 
 ## 📋 Beschrijving
 
-Haalt groepsrelaties op zoals families, gezinnen en koppels. Toont welke vluchtelingen bij elkaar horen 
-en op welke locatie ze verblijven.
+Haalt groepsrelaties op uit het VVS systeem.
+
+**Response bevat**: 4 velden zoals `GroepId`, `OpvangLocatieId`, etc.
+
+**Privacy**: Bevat indirecte persoonsinformatie via VluchtelingId.
 
 ## 🔧 Parameters
 

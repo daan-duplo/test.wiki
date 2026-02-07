@@ -1,12 +1,15 @@
 # GetVerhuizingen
 
 **Endpoint**: `GET /GetVerhuizingen`  
-**Privacy**: ⚠️ GEMIDDELD
+**Privacy**: ⚠️ Gemiddeld
 
 ## 📋 Beschrijving
 
-Haalt verhuisbewegingen op tussen verschillende opvanglocaties. Toont wanneer vluchtelingen verplaatst zijn 
-van oude naar nieuwe locaties.
+Haalt verplaatsingen op uit het VVS systeem.
+
+**Response bevat**: 7 velden zoals `VerhuizingId`, `DatumVerhuizing`, etc.
+
+**Privacy**: Bevat indirecte persoonsinformatie via VluchtelingId.
 
 ## 🔧 Parameters
 

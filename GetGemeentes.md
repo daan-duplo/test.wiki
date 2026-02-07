@@ -1,12 +1,13 @@
 # GetGemeentes
 
 **Endpoint**: `GET /GetGemeentes`  
-**Privacy**: ✅ LAAG RISICO
+**Privacy**: ✅ Laag
 
 ## 📋 Beschrijving
 
-Haalt gemeente-niveau statistieken op over aantallen vluchtelingen in gemeentelijke versus particuliere opvang. 
-Bevat geaggregeerde cijfers zonder individuele persoonsinformatie.
+Haalt gemeente statistieken op uit het VVS systeem.
+
+**Response bevat**: 6 velden zoals `GemeendeId`, `Naam`, etc.
 
 ## 🔧 Parameters
 

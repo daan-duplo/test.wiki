@@ -1,14 +1,15 @@
 # GetPersonen
 
 **Endpoint**: `GET /GetPersonen`  
-**Privacy**: ⚠️ HOOG RISICO
+**Privacy**: ⚠️ Hoog
 
 ## 📋 Beschrijving
 
-Haalt alle vluchtelingengegevens op uit het VVS systeem. Dit endpoint bevat uitgebreide persoonsinformatie inclusief 
-demografische gegevens, medische/zorgbehoeften, statusgegevens en identificatie-informatie. 
+Haalt vluchtelingen op uit het VVS systeem.
 
-**Let op**: Dit endpoint bevat bijzondere persoonsgegevens volgens AVG Artikel 9 en vereist strikte privacy compliance.
+**Response bevat**: 53 velden zoals `VluchtelingId`, `OpvanglocatieId`, etc.
+
+**⚠️ Let op**: Dit endpoint bevat bijzondere persoonsgegevens volgens AVG Artikel 9 en vereist strikte privacy compliance.
 
 ## 🔧 Parameters
 
@@ -83,6 +84,9 @@ demografische gegevens, medische/zorgbehoeften, statusgegevens en identificatie-
 - `Voornaam`
 - `Achternaam`
 - `Geboortedatum`
+- `Telefoonnummer`
+- `Email`
+- `Znummer`
 
 
 ## 💻 Voorbeeld

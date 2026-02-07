@@ -1,12 +1,13 @@
 # GetLocaties
 
 **Endpoint**: `GET /GetLocaties`  
-**Privacy**: ✅ LAAG RISICO
+**Privacy**: ✅ Laag
 
 ## 📋 Beschrijving
 
-Haalt alle opvanglocaties op met details over capaciteit, faciliteiten, geschiktheid en geografische ligging. 
-Deze data is publiek en bevat geen persoonsgegevens.
+Haalt opvanglocaties op uit het VVS systeem.
+
+**Response bevat**: 47 velden zoals `OpvanglocatieId`, `VeiligheidsregioCode`, etc.
 
 ## 🔧 Parameters
 
